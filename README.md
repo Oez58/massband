@@ -36,6 +36,19 @@ Service `0783b03e-8535-b5a0-7140-a304d2495cb7`, Notify `0783b03e-8535-b5a0-7140-
 
 Ein `S` bei Länge 0 heißt: Band wurde auf null gesetzt. Frames aus lauter Nullbytes sind Füllframes.
 
+## Weiterentwickeln
+
+Alles steckt in `index.html`: Aussehen, Texte und Logik. Kein Build, keine Bibliotheken.
+
+1. `index.html` ändern. `massband.v1` und die Kürzel in `SPOTS` nicht umbenennen, sonst sind alte Messwerte nicht mehr lesbar.
+2. Lokal testen: `python3 -m http.server 8000 --bind 127.0.0.1`, dann `http://localhost:8000` in Chrome am selben Gerät öffnen.
+3. Versionsnummer unten in `index.html` erhöhen und die Änderung in `CHANGELOG.md` eintragen.
+4. Auf `main` pushen. GitHub Pages veröffentlicht automatisch.
+
+Zurück zu einem alten Stand: `git log --oneline`, dann `git revert <Commit>` und pushen.
+
+Änderungen je Version: [CHANGELOG.md](CHANGELOG.md)
+
 ## Dank
 
 Das Protokoll haben diese Projekte entschlüsselt (alle MIT-Lizenz):
