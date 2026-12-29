@@ -1,0 +1,3 @@
+# Messwerte gehoeren nicht ins Repo
+*.csv
+massband-backup-*.json
